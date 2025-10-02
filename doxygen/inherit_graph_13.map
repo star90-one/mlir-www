@@ -1,0 +1,211 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="node1" title=" " alt="" coords="527,231,685,258"/>
+<area shape="rect" id="node2" href="$classConvertAliasResource.html" title=" " alt="" coords="922,297,1126,339"/>
+<area shape="rect" id="node4" href="$classConvertAliasResource.html" title=" " alt="" coords="936,5,1112,47"/>
+<area shape="rect" id="node6" href="$classConvertAliasResource.html" title=" " alt="" coords="929,71,1119,112"/>
+<area shape="rect" id="node8" href="$classConvertAliasResource.html" title=" " alt="" coords="941,428,1107,469"/>
+<area shape="rect" id="node10" href="$classConvertAliasResource.html" title=" " alt="" coords="941,363,1107,404"/>
+<area shape="rect" id="node12" href="$classSpecifierGetterSetterOpConverter.html" title=" " alt="" coords="899,137,1149,193"/>
+<area shape="rect" id="node14" href="$classSpecifierGetterSetterOpConverter.html" title=" " alt="" coords="898,217,1150,273"/>
+<area shape="rect" id="node3" href="$structConvertVariable.html" title=" " alt="" coords="1319,305,1446,331"/>
+<area shape="rect" id="node5" href="$structConvertAddressOf.html" title=" " alt="" coords="1313,13,1453,39"/>
+<area shape="rect" id="node7" href="$structConvertAccessChain.html" title=" " alt="" coords="1305,78,1460,105"/>
+<area shape="rect" id="node9" href="$structConvertStore.html" title=" " alt="" coords="1329,530,1436,557"/>
+<area shape="rect" id="node11" href="$structConvertLoad.html" title=" " alt="" coords="1331,443,1435,470"/>
+<area shape="rect" id="node13" href="$structStorageSpecifierSetOpConverter.html" title=" " alt="" coords="1267,151,1498,178"/>
+<area shape="rect" id="node15" href="$structStorageSpecifierGetOpConverter.html" title=" " alt="" coords="1266,231,1499,258"/>
+<area shape="rect" id="node16" href="$classmlir_1_1Pattern.html" title="This class contains all of the data related to a pattern, but does not contain any methods or logic f..." alt="" coords="5,1023,108,1050"/>
+<area shape="rect" id="node17" href="$classmlir_1_1RewritePattern.html" title="RewritePattern is the common base class for all DAG to DAG replacements." alt="" coords="175,994,327,1021"/>
+<area shape="rect" id="node209" href="$classmlir_1_1detail_1_1PDLByteCodePattern.html" title=" " alt="" coords="156,1045,345,1087"/>
+<area shape="rect" id="node18" href="$structmlir_1_1HomomorphismSimplification.html" title=" " alt="" coords="393,5199,819,5314"/>
+<area shape="rect" id="node20" href="$classSortCommutativeOperands.html" title="Sorts the operands of op in ascending order of the &quot;key&quot; associated with each operand iff op is commu..." alt="" coords="507,782,705,809"/>
+<area shape="rect" id="node21" href="$classmlir_1_1ConversionPattern.html" title="Base class for the conversion patterns." alt="" coords="519,1023,693,1050"/>
+<area shape="rect" id="node70" href="$structmlir_1_1HomomorphismSimplification.html" title=" " alt="" coords="413,833,799,933"/>
+<area shape="rect" id="node71" href="$classmlir_1_1OpTraitRewritePattern.html" title="OpTraitRewritePattern is a wrapper around RewritePattern that allows for matching and rewriting again..." alt="" coords="507,957,705,999"/>
+<area shape="rect" id="node72" href="$structmlir_1_1detail_1_1OpOrInterfaceRewritePatternBase.html" title="OpOrInterfaceRewritePatternBase is a wrapper around RewritePattern that allows for matching and rewri..." alt="" coords="485,3953,727,3995"/>
+<area shape="rect" id="node19" href="$structmlir_1_1EndomorphismSimplification.html" title=" " alt="" coords="867,6441,1181,6526"/>
+<area shape="rect" id="node22" href="$classmlir_1_1OpConversionPattern.html" title=" " alt="" coords="927,1807,1121,1848"/>
+<area shape="rect" id="node24" href="$classmlir_1_1OpConversionPattern.html" title=" " alt="" coords="927,689,1121,731"/>
+<area shape="rect" id="node26" href="$classmlir_1_1OpConversionPattern.html" title=" " alt="" coords="927,755,1121,796"/>
+<area shape="rect" id="node28" href="$classmlir_1_1OpConversionPattern.html" title=" " alt="" coords="925,820,1123,861"/>
+<area shape="rect" id="node30" href="$classmlir_1_1OpConversionPattern.html" title=" " alt="" coords="927,493,1121,535"/>
+<area shape="rect" id="node31" href="$classmlir_1_1OpConversionPattern.html" title=" " alt="" coords="927,559,1121,600"/>
+<area shape="rect" id="node32" href="$classmlir_1_1OpConversionPattern.html" title=" " alt="" coords="919,885,1129,927"/>
+<area shape="rect" id="node34" href="$classmlir_1_1OpConversionPattern.html" title=" " alt="" coords="927,951,1121,992"/>
+<area shape="rect" id="node36" href="$classmlir_1_1OpConversionPattern.html" title=" " alt="" coords="927,1016,1121,1057"/>
+<area shape="rect" id="node38" href="$classmlir_1_1OpConversionPattern.html" title=" " alt="" coords="927,1081,1121,1123"/>
+<area shape="rect" id="node40" href="$classmlir_1_1OpConversionPattern.html" title=" " alt="" coords="927,1147,1121,1188"/>
+<area shape="rect" id="node42" href="$classmlir_1_1ConvertToLLVMPattern.html" title="Base class for operation conversions targeting the LLVM IR dialect." alt="" coords="923,1375,1125,1402"/>
+<area shape="rect" id="node66" href="$classmlir_1_1OpConversionPattern.html" title="OpConversionPattern is a wrapper around ConversionPattern that allows for matching and rewriting agai..." alt="" coords="927,1575,1121,1616"/>
+<area shape="rect" id="node68" href="$classmlir_1_1OpInterfaceConversionPattern.html" title="OpInterfaceConversionPattern is a wrapper around ConversionPattern that allows for matching and rewri..." alt="" coords="921,1427,1127,1468"/>
+<area shape="rect" id="node69" href="$classmlir_1_1OpTraitConversionPattern.html" title="OpTraitConversionPattern is a wrapper around ConversionPattern that allows for matching and rewriting..." alt="" coords="913,624,1135,665"/>
+<area shape="rect" id="node23" href="$structmlir_1_1spirv_1_1ElementwiseOpPattern.html" title="Converts elementwise unary, binary and ternary standard operations to SPIR&#45;V operations." alt="" coords="1283,1859,1482,1900"/>
+<area shape="rect" id="node25" href="$classConvertAliasResource.html" title=" " alt="" coords="1300,689,1465,731"/>
+<area shape="rect" id="node27" href="$structIndexSwitchOpLowering.html" title=" " alt="" coords="1293,762,1472,789"/>
+<area shape="rect" id="node29" href="$structStorageSpecifierInitOpConverter.html" title=" " alt="" coords="1267,819,1498,846"/>
+<area shape="rect" id="node33" href="$classGPUSubgroupReduceConversion.html" title="Pattern to convert a gpu.subgroup_reduce op into a SPIR&#45;V group op." alt="" coords="1267,870,1499,897"/>
+<area shape="rect" id="node35" href="$classGPUAllReduceConversion.html" title="Pattern to convert a gpu.all_reduce op into a SPIR&#45;V group op." alt="" coords="1289,921,1477,947"/>
+<area shape="rect" id="node37" href="$classmlir_1_1SPIRVToLLVMConversion.html" title=" " alt="" coords="1275,972,1490,1013"/>
+<area shape="rect" id="node39" href="$classYieldOpLowering.html" title=" " alt="" coords="1317,1038,1448,1065"/>
+<area shape="rect" id="node41" href="$classAssertOpLowering.html" title=" " alt="" coords="1647,1063,1787,1090"/>
+<area shape="rect" id="node43" href="$classmlir_1_1ConvertOpToLLVMPattern.html" title=" " alt="" coords="1273,1467,1492,1508"/>
+<area shape="rect" id="node45" href="$classmlir_1_1ConvertOpToLLVMPattern.html" title=" " alt="" coords="1273,1532,1492,1573"/>
+<area shape="rect" id="node49" href="$classmlir_1_1ConvertOpToLLVMPattern.html" title=" " alt="" coords="1273,1597,1492,1639"/>
+<area shape="rect" id="node51" href="$classmlir_1_1ConvertOpToLLVMPattern.html" title=" " alt="" coords="1273,1663,1492,1704"/>
+<area shape="rect" id="node53" href="$classmlir_1_1ConvertOpToLLVMPattern.html" title=" " alt="" coords="1273,1728,1492,1769"/>
+<area shape="rect" id="node55" href="$classmlir_1_1ConvertOpToLLVMPattern.html" title=" " alt="" coords="1273,1205,1492,1247"/>
+<area shape="rect" id="node57" href="$classmlir_1_1ConvertOpToLLVMPattern.html" title=" " alt="" coords="1253,1271,1512,1312"/>
+<area shape="rect" id="node59" href="$classmlir_1_1ConvertOpToLLVMPattern.html" title=" " alt="" coords="1273,1140,1492,1181"/>
+<area shape="rect" id="node60" href="$classmlir_1_1ConvertOpInterfaceToLLVMPattern.html" title="Utility class for operation conversions targeting the LLVM dialect that allows for matching and rewri..." alt="" coords="1279,1336,1487,1377"/>
+<area shape="rect" id="node61" href="$classmlir_1_1ConvertOpToLLVMPattern.html" title="Utility class for operation conversions targeting the LLVM dialect that match exactly one source oper..." alt="" coords="1273,1401,1492,1443"/>
+<area shape="rect" id="node44" href="$structmlir_1_1gpu_1_1index__lowering_1_1OpLowering.html" title=" " alt="" coords="1624,1493,1811,1549"/>
+<area shape="rect" id="node46" href="$structmlir_1_1GPUPrintfOpToHIPLowering.html" title="The lowering of gpu.printf to a call to HIP hostcalls." alt="" coords="1601,1573,1833,1599"/>
+<area shape="rect" id="node47" href="$structmlir_1_1GPUPrintfOpToLLVMCallLowering.html" title="The lowering of gpu.printf to a call to an external printf() function." alt="" coords="1612,1624,1823,1665"/>
+<area shape="rect" id="node48" href="$structmlir_1_1GPUPrintfOpToVPrintfLowering.html" title="Lowering of gpu.printf to a vprintf standard library." alt="" coords="1620,1689,1815,1731"/>
+<area shape="rect" id="node50" href="$structmlir_1_1GPUFuncOpLowering.html" title=" " alt="" coords="1622,1755,1813,1782"/>
+<area shape="rect" id="node52" href="$structmlir_1_1GPUReturnOpLowering.html" title=" " alt="" coords="1615,1806,1819,1833"/>
+<area shape="rect" id="node54" href="$classTransposeOpLowering.html" title="Rewrite AVX2&#45;specific vector.transpose, for the supported cases and depending on the TransposeLowerin..." alt="" coords="1635,2978,1799,3005"/>
+<area shape="rect" id="node56" href="$structSincosOpLowering.html" title=" " alt="" coords="1647,1114,1788,1141"/>
+<area shape="rect" id="node58" href="$structmlir_1_1GPUDynamicSharedMemoryOpLowering.html" title="Lowering for gpu.dynamic.shared.memory to LLVM dialect." alt="" coords="1597,1165,1838,1207"/>
+<area shape="rect" id="node62" href="$classmlir_1_1OneToOneConvertToLLVMPattern.html" title="Generic implementation of one&#45;to&#45;one conversion from &quot;SourceOp&quot; to &quot;TargetOp&quot; where the latter belong..." alt="" coords="1584,1361,1851,1403"/>
+<area shape="rect" id="node63" href="$structmlir_1_1OpToFuncCallLowering.html" title="Rewriting that replaces SourceOp with a CallOp to f32Func or f64Func or f32ApproxFunc or f16Func or i..." alt="" coords="1616,1427,1819,1468"/>
+<area shape="rect" id="node64" href="$structmlir_1_1ScalarizeVectorOpLowering.html" title="Unrolls SourceOp to array/vector elements." alt="" coords="1601,1231,1834,1272"/>
+<area shape="rect" id="node65" href="$classmlir_1_1VectorConvertToLLVMPattern.html" title="Basic lowering implementation to rewrite Ops with just one result to the LLVM Dialect." alt="" coords="1586,1296,1849,1337"/>
+<area shape="rect" id="node67" href="$classSpecifierGetterSetterOpConverter.html" title=" " alt="" coords="1263,1793,1503,1835"/>
+<area shape="rect" id="node73" href="$structmlir_1_1OpInterfaceRewritePattern.html" title=" " alt="" coords="883,2559,1165,2600"/>
+<area shape="rect" id="node75" href="$structmlir_1_1OpInterfaceRewritePattern.html" title=" " alt="" coords="933,2657,1115,2699"/>
+<area shape="rect" id="node79" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="897,2788,1151,2829"/>
+<area shape="rect" id="node81" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="935,2853,1113,2895"/>
+<area shape="rect" id="node83" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,2919,1109,2960"/>
+<area shape="rect" id="node85" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,2984,1109,3025"/>
+<area shape="rect" id="node87" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,3049,1109,3091"/>
+<area shape="rect" id="node89" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,3115,1109,3156"/>
+<area shape="rect" id="node91" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,3180,1109,3221"/>
+<area shape="rect" id="node93" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,3245,1109,3287"/>
+<area shape="rect" id="node95" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,3311,1109,3352"/>
+<area shape="rect" id="node97" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,3376,1109,3417"/>
+<area shape="rect" id="node99" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,3441,1109,3483"/>
+<area shape="rect" id="node101" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,3507,1109,3548"/>
+<area shape="rect" id="node103" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,3573,1109,3615"/>
+<area shape="rect" id="node105" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,3640,1109,3681"/>
+<area shape="rect" id="node107" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,3709,1109,3751"/>
+<area shape="rect" id="node109" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,3783,1109,3824"/>
+<area shape="rect" id="node111" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,3864,1109,3905"/>
+<area shape="rect" id="node113" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="920,3931,1128,3958"/>
+<area shape="rect" id="node118" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,3993,1109,4035"/>
+<area shape="rect" id="node120" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,4249,1109,4291"/>
+<area shape="rect" id="node129" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="935,4323,1113,4364"/>
+<area shape="rect" id="node131" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,4408,1109,4449"/>
+<area shape="rect" id="node133" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,4489,1109,4531"/>
+<area shape="rect" id="node135" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,4587,1109,4628"/>
+<area shape="rect" id="node137" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,4715,1109,4756"/>
+<area shape="rect" id="node139" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="935,4800,1113,4841"/>
+<area shape="rect" id="node142" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="937,4876,1111,4917"/>
+<area shape="rect" id="node144" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,4952,1109,4993"/>
+<area shape="rect" id="node147" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,5017,1109,5059"/>
+<area shape="rect" id="node149" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,5083,1109,5124"/>
+<area shape="rect" id="node151" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,5148,1109,5189"/>
+<area shape="rect" id="node153" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="937,5215,1111,5256"/>
+<area shape="rect" id="node155" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="932,5280,1116,5321"/>
+<area shape="rect" id="node158" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="918,5345,1130,5387"/>
+<area shape="rect" id="node160" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,5411,1109,5452"/>
+<area shape="rect" id="node162" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,5476,1109,5517"/>
+<area shape="rect" id="node164" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="932,4071,1116,4112"/>
+<area shape="rect" id="node165" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="922,5543,1126,5584"/>
+<area shape="rect" id="node167" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="919,5609,1129,5651"/>
+<area shape="rect" id="node169" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,5679,1109,5720"/>
+<area shape="rect" id="node171" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,5752,1109,5793"/>
+<area shape="rect" id="node173" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,5819,1109,5860"/>
+<area shape="rect" id="node176" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="922,5903,1126,5944"/>
+<area shape="rect" id="node178" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="927,5997,1121,6039"/>
+<area shape="rect" id="node182" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,6193,1109,6235"/>
+<area shape="rect" id="node186" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,6309,1109,6351"/>
+<area shape="rect" id="node189" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,6375,1109,6416"/>
+<area shape="rect" id="node191" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,1968,1109,2009"/>
+<area shape="rect" id="node194" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="921,2033,1127,2075"/>
+<area shape="rect" id="node196" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,2099,1109,2140"/>
+<area shape="rect" id="node198" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,2195,1109,2236"/>
+<area shape="rect" id="node200" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="926,2289,1122,2331"/>
+<area shape="rect" id="node203" href="$structmlir_1_1OpRewritePattern.html" title=" " alt="" coords="939,2421,1109,2463"/>
+<area shape="rect" id="node206" href="$structmlir_1_1OpInterfaceRewritePattern.html" title="OpInterfaceRewritePattern is a wrapper around RewritePattern that allows for matching and rewriting a..." alt="" coords="933,2356,1115,2397"/>
+<area shape="rect" id="node207" href="$structmlir_1_1OpRewritePattern.html" title="OpRewritePattern is a wrapper around RewritePattern that allows for matching and rewriting against an..." alt="" coords="939,2489,1109,2531"/>
+<area shape="rect" id="node74" href="$structFoldTensorCastProducerOp.html" title="Folds a tensor.cast op into a consuming DestinationStyleOpInterface op if the tensor...." alt="" coords="1285,2523,1480,2550"/>
+<area shape="rect" id="node76" href="$structVectorizeConvolution.html" title=" " alt="" coords="1303,2574,1463,2601"/>
+<area shape="rect" id="node77" href="$structmlir_1_1linalg_1_1LinalgGeneralizationPattern.html" title="Linalg generalization pattern." alt="" coords="1265,2625,1500,2667"/>
+<area shape="rect" id="node78" href="$classmlir_1_1linalg_1_1LinalgOpToLibraryCallRewrite.html" title=" " alt="" coords="1297,2691,1468,2732"/>
+<area shape="rect" id="node80" href="$structmlir_1_1linalg_1_1DownscaleDepthwiseConv2DNhwcHwcOp.html" title="Rewrites 2&#45;D depthwise convolution ops with size&#45;1 (w, kw) or (h, kh) dimensions into 1&#45;D depthwise c..." alt="" coords="1263,2756,1503,2797"/>
+<area shape="rect" id="node82" href="$structMaxPool2dIsNoOp.html" title=" " alt="" coords="1312,2822,1453,2849"/>
+<area shape="rect" id="node84" href="$structmlir_1_1shard_1_1OpRewritePatternWithSymbolTableCollection.html" title=" " alt="" coords="1259,2873,1507,2915"/>
+<area shape="rect" id="node86" href="$structmlir_1_1math_1_1ErfcPolynomialApproximation.html" title=" " alt="" coords="1285,2939,1481,2980"/>
+<area shape="rect" id="node88" href="$structmlir_1_1linalg_1_1DecomposeOuterUnitDimsPackOpPattern.html" title="Rewrites a linalg::PackOp into a sequence of:" alt="" coords="1276,3004,1489,3045"/>
+<area shape="rect" id="node90" href="$structmlir_1_1ComposeCollapseOfExpandOp.html" title="Pattern to compose collapse_shape(expand_shape(src, reassociation_1), reassociation_2)." alt="" coords="1265,3070,1501,3126"/>
+<area shape="rect" id="node92" href="$structMergeComplexBitcast.html" title=" " alt="" coords="1299,3150,1466,3177"/>
+<area shape="rect" id="node94" href="$structmlir_1_1linalg_1_1FoldTensorCastPackOp.html" title="Folds a tensor.cast op into a consuming PackOp op if the tensor.cast has source that is more static t..." alt="" coords="1298,3201,1467,3243"/>
+<area shape="rect" id="node96" href="$structmlir_1_1ComposeExpandOfCollapseOp.html" title=" " alt="" coords="1259,3267,1506,3308"/>
+<area shape="rect" id="node98" href="$structUModSimplification.html" title=" " alt="" coords="1308,3333,1457,3359"/>
+<area shape="rect" id="node100" href="$structInsertSliceOfInsertSliceFolder.html" title=" " alt="" coords="1296,3384,1469,3425"/>
+<area shape="rect" id="node102" href="$structCollapseShapeOpMemRefCastFolder.html" title=" " alt="" coords="1273,3449,1493,3491"/>
+<area shape="rect" id="node104" href="$structmlir_1_1linalg_1_1LinalgSpecializationPattern.html" title=" " alt="" coords="1267,3515,1498,3556"/>
+<area shape="rect" id="node106" href="$classFromElementsToShapeCast.html" title="Rewrite from_elements on multiple scalar extracts as a shape_cast on a single extract." alt="" coords="1283,3581,1482,3607"/>
+<area shape="rect" id="node108" href="$structmlir_1_1linalg_1_1DecomposeOuterUnitDimsUnPackOpPattern.html" title="Rewrites a linalg::UnPackOp into a sequence of rank&#45;reduced." alt="" coords="1276,3632,1489,3673"/>
+<area shape="rect" id="node110" href="$classWrapFuncInClass.html" title=" " alt="" coords="1316,3698,1449,3725"/>
+<area shape="rect" id="node112" href="$structConcatOptimization.html" title=" " alt="" coords="1307,3749,1458,3775"/>
+<area shape="rect" id="node114" href="$structCanonicalizeAffineMinMaxOpExprAndTermOrder.html" title="Canonicalize the affine map result expression order of an affine min/max operation." alt="" coords="1283,3800,1483,3841"/>
+<area shape="rect" id="node115" href="$structCanonicalizeSingleResultAffineMinMaxOp.html" title=" " alt="" coords="1289,3865,1476,3907"/>
+<area shape="rect" id="node116" href="$structDeduplicateAffineMinMaxExpressions.html" title="Remove duplicated expressions in affine min/max ops." alt="" coords="1229,3931,1536,3958"/>
+<area shape="rect" id="node117" href="$structMergeAffineMinMaxOp.html" title="Merge an affine min/max op to its consumers if its consumer is also an affine min/max op." alt="" coords="1278,3982,1487,4009"/>
+<area shape="rect" id="node119" href="$structmlir_1_1math_1_1ErfPolynomialApproximation.html" title=" " alt="" coords="1288,4033,1477,4075"/>
+<area shape="rect" id="node121" href="$structVectorizePadOpUserPattern.html" title=" " alt="" coords="1283,4281,1482,4323"/>
+<area shape="rect" id="node123" href="$structVectorizePadOpUserPattern.html" title=" " alt="" coords="1281,4347,1485,4388"/>
+<area shape="rect" id="node125" href="$structVectorizePadOpUserPattern.html" title=" " alt="" coords="1279,4216,1486,4257"/>
+<area shape="rect" id="node127" href="$structVectorizePadOpUserPattern.html" title="Base pattern for rewriting tensor::PadOps whose result is consumed by a given operation type OpTy." alt="" coords="1283,4412,1482,4453"/>
+<area shape="rect" id="node128" href="$structmlir_1_1linalg_1_1DecomposePadOpPattern.html" title="Rewrite a tensor::PadOp into a sequence of EmptyOp, FillOp and InsertSliceOp." alt="" coords="1283,4151,1483,4192"/>
+<area shape="rect" id="node122" href="$structPadOpVectorizationWithInsertSlicePattern.html" title="Rewrite use of tensor::PadOp result in InsertSliceOp." alt="" coords="1610,4281,1825,4323"/>
+<area shape="rect" id="node124" href="$structPadOpVectorizationWithTransferReadPattern.html" title="Rewrite use of tensor::PadOp result in TransferReadOp." alt="" coords="1602,4347,1833,4388"/>
+<area shape="rect" id="node126" href="$structPadOpVectorizationWithTransferWritePattern.html" title="Rewrite use of tensor::PadOp result in TransferWriteOp." alt="" coords="1602,4216,1833,4257"/>
+<area shape="rect" id="node130" href="$structFoldBroadcasts.html" title="Fold back&#45;to&#45;back broadcasts together." alt="" coords="1322,4478,1443,4505"/>
+<area shape="rect" id="node132" href="$structmlir_1_1linalg_1_1FoldTensorCastUnPackOp.html" title="Folds a tensor.cast op into a consuming UnPackOp op if the tensor.cast has source that is more static..." alt="" coords="1298,4529,1467,4571"/>
+<area shape="rect" id="node134" href="$structmlir_1_1linalg_1_1CopyVectorizationPattern.html" title="Vectorization pattern for memref::CopyOp." alt="" coords="1273,4595,1492,4636"/>
+<area shape="rect" id="node136" href="$structmlir_1_1ComposeReassociativeReshapeOps.html" title="Pattern to collapse producer/consumer reshape ops that are both collapsing dimensions or are both exp..." alt="" coords="1277,4661,1488,4717"/>
+<area shape="rect" id="node138" href="$structMulExtendedFold.html" title=" " alt="" coords="1285,4741,1480,4783"/>
+<area shape="rect" id="node140" href="$structFoldTransposeWithTranspose.html" title="Fold transpose with transpose." alt="" coords="1278,4807,1487,4834"/>
+<area shape="rect" id="node141" href="$structSwapTransposeWithBroadcast.html" title="This pattern canonicalize transpose by swapping the order of broadcast and transpose: transpose(broad..." alt="" coords="1274,4858,1491,4885"/>
+<area shape="rect" id="node143" href="$structFoldConstantCase.html" title=" " alt="" coords="1313,4909,1452,4935"/>
+<area shape="rect" id="node145" href="$structAllocaScopeHoister.html" title="Move allocations into an allocation scope, if it is legal to move them (e.g." alt="" coords="1309,4959,1457,4986"/>
+<area shape="rect" id="node146" href="$structAllocaScopeInliner.html" title="Inline an AllocaScopeOp if either the direct parent is an allocation scope or it contains no allocati..." alt="" coords="1311,5010,1454,5037"/>
+<area shape="rect" id="node148" href="$structSelectToExtUI.html" title=" " alt="" coords="1327,5061,1438,5087"/>
+<area shape="rect" id="node150" href="$structRemoveUnusedLvlCrds.html" title=" " alt="" coords="1296,5111,1469,5138"/>
+<area shape="rect" id="node152" href="$classmlir_1_1scf_1_1ForLoopPipeliningPattern.html" title=" " alt="" coords="1284,5163,1481,5204"/>
+<area shape="rect" id="node154" href="$structIAddCarryFold.html" title=" " alt="" coords="1326,5229,1439,5255"/>
+<area shape="rect" id="node156" href="$classConvertSameRankInsertStridedSliceIntoShuffle.html" title="RewritePattern for InsertStridedSliceOp where source and destination vectors have the same rank." alt="" coords="1269,5280,1496,5321"/>
+<area shape="rect" id="node157" href="$classDecomposeDifferentRankInsertStridedSlice.html" title="RewritePattern for InsertStridedSliceOp where source and destination vectors have different ranks." alt="" coords="1269,5345,1496,5387"/>
+<area shape="rect" id="node159" href="$structmlir_1_1xegpu_1_1FoldConvertLayoutOp.html" title=" " alt="" coords="1292,5411,1473,5452"/>
+<area shape="rect" id="node161" href="$structFoldAddIntoDest.html" title="Replace a linalg.add with one operand the single user of a contraction, which has a zero&#45;filled,..." alt="" coords="1318,5477,1447,5503"/>
+<area shape="rect" id="node163" href="$structCanonicalizeContractAdd.html" title="Return a fused vector::ContractionOp which represents a patterns such as:" alt="" coords="1290,5528,1475,5569"/>
+<area shape="rect" id="node166" href="$structmlir_1_1linalg_1_1LinalgCopyVTRForwardingPattern.html" title="Match and rewrite for the pattern:" alt="" coords="1297,5593,1469,5635"/>
+<area shape="rect" id="node168" href="$structmlir_1_1gpu_1_1WarpDistributionPattern.html" title=" " alt="" coords="1284,5659,1481,5700"/>
+<area shape="rect" id="node170" href="$structMergeArithBitcast.html" title=" " alt="" coords="1313,5725,1452,5751"/>
+<area shape="rect" id="node172" href="$classCmpFIntToFPConst.html" title=" " alt="" coords="1311,5775,1455,5802"/>
+<area shape="rect" id="node174" href="$structClampClampOptimization.html" title=" " alt="" coords="1287,5877,1478,5903"/>
+<area shape="rect" id="node175" href="$structClampIsNoOp.html" title=" " alt="" coords="1327,5826,1438,5853"/>
+<area shape="rect" id="node177" href="$structUMulExtendedOpXOne.html" title=" " alt="" coords="1298,5927,1467,5954"/>
+<area shape="rect" id="node179" href="$classConvert1DExtractStridedSliceIntoExtractInsertChain.html" title="For a 1&#45;D ExtractStridedSlice, breaks it down into a chain of Extract ops to extract each element fro..." alt="" coords="1275,5979,1490,6020"/>
+<area shape="rect" id="node180" href="$classConvert1DExtractStridedSliceIntoShuffle.html" title="RewritePattern for ExtractStridedSliceOp where source and destination vectors are 1&#45;D." alt="" coords="1275,6044,1490,6085"/>
+<area shape="rect" id="node181" href="$classDecomposeNDExtractStridedSlice.html" title="RewritePattern for ExtractStridedSliceOp where the source vector is n&#45;D." alt="" coords="1277,6109,1488,6151"/>
+<area shape="rect" id="node183" href="$structConcatSliceOptimization.html" title=" " alt="" coords="1291,6175,1474,6202"/>
+<area shape="rect" id="node184" href="$structPadSliceOptimization.html" title=" " alt="" coords="1303,6226,1463,6253"/>
+<area shape="rect" id="node185" href="$structSliceDynamicSizeCanonicalization.html" title=" " alt="" coords="1259,6277,1506,6303"/>
+<area shape="rect" id="node187" href="$structmlir_1_1linalg_1_1DownscaleConv2DOp.html" title=" " alt="" coords="1263,6407,1503,6434"/>
+<area shape="rect" id="node188" href="$structmlir_1_1linalg_1_1DownscaleSizeOneWindowed2DConvolution.html" title="Rewrites 2&#45;D convolution ops with size&#45;1 window dimensions into 1&#45;D convolution ops." alt="" coords="1277,6327,1489,6383"/>
+<area shape="rect" id="node190" href="$structFoldLaunchArguments.html" title="Simplify the gpu.launch when the range of a thread or block ID is trivially known to be one." alt="" coords="1299,6458,1466,6485"/>
+<area shape="rect" id="node192" href="$structConsolidateTransposeOptimization.html" title=" " alt="" coords="1259,1925,1507,1951"/>
+<area shape="rect" id="node193" href="$structTransposeIsReshape.html" title=" " alt="" coords="1305,1975,1460,2002"/>
+<area shape="rect" id="node195" href="$structmlir_1_1linalg_1_1LinalgCopyVTWForwardingPattern.html" title="Match and rewrite for the pattern:" alt="" coords="1297,2027,1469,2068"/>
+<area shape="rect" id="node197" href="$structmlir_1_1amdgpu_1_1FoldMemRefOpsIntoGatherToLDSOp.html" title=" " alt="" coords="1283,2092,1482,2133"/>
+<area shape="rect" id="node199" href="$classmlir_1_1OpWithOffsetSizesAndStridesConstantArgumentFolder.html" title="Pattern to rewrite dynamic offsets/sizes/strides of view/slice&#45;like ops as constant arguments." alt="" coords="1243,2158,1523,2214"/>
+<area shape="rect" id="node201" href="$structSwapExtractSliceOfFill.html" title="swaps: tensor.extract_slice(linalg.fill(cst, init)) with: linalg.fill(cst, tensor...." alt="" coords="1299,2238,1467,2265"/>
+<area shape="rect" id="node202" href="$structmlir_1_1linalg_1_1ExtractSliceOfPadTensorSwapPattern.html" title="Rewrite extract_slice(tensor.pad(x)) into tensor.pad(extract_slice(x))." alt="" coords="1291,2289,1474,2331"/>
+<area shape="rect" id="node204" href="$structMultiBlockExecuteInliner.html" title=" " alt="" coords="1291,2355,1474,2382"/>
+<area shape="rect" id="node205" href="$structSingleBlockExecuteInliner.html" title=" " alt="" coords="1287,2406,1478,2433"/>
+<area shape="rect" id="node208" href="$structmlir_1_1vector_1_1MaskableOpRewritePattern.html" title="A pattern for ops that implement MaskableOpInterface and that might be masked (i.e." alt="" coords="1277,2457,1488,2499"/>
+</map>
